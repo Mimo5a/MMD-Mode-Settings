@@ -33,6 +33,6 @@ Please use the Modular Avatar (MA) version instead.
 
 To undo the changes, simply click **Remove Settings**.
 
-# Terms of Use
+# License
 
-Please do not claim this work as your own, resell it, or redistribute it.
+This project is licensed under the [Apache License 2.0](https://github.com/Mimo5a/MMD-Mode-Settings#Apache-2.0-1-ov-file).
